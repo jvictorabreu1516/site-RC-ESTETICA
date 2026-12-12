@@ -104,10 +104,14 @@
   .btn-gold{
     background:var(--gold);
     color:var(--ivory);
+    padding: 7px 8px;
+    gap: 5px;
   }
     .btn-gold2 {
     background:var(--gold);
     color:var(--ivory);
+    padding: 7px 8px;
+    gap:5px;
   }
   .btn-gold:hover{
     background:var(--gold-soft);
