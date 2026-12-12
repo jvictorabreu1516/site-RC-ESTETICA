@@ -105,7 +105,16 @@
     background:var(--gold);
     color:var(--ivory);
   }
+    .btn-gold2 {
+    background:var(--gold);
+    color:var(--ivory);
+  }
   .btn-gold:hover{
+    background:var(--gold-soft);
+    transform:translateY(-1px);
+    box-shadow:0 10px 30px -8px rgba(242,167,101,0.55);
+  }
+  .btn-gold2:hover{
     background:var(--gold-soft);
     transform:translateY(-1px);
     box-shadow:0 10px 30px -8px rgba(242,167,101,0.55);
